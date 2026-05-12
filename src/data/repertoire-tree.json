@@ -1,0 +1,581 @@
+{
+  "id": "root",
+  "whiteMove": "e4",
+  "whiteMoveExplanation": "Control the center, open lines for the queen and king's bishop.",
+  "isDecisionPoint": false,
+  "category": "main",
+  "openingName": "1.e4",
+  "plan": {
+    "shortDescription": "Fight for the center, develop pieces, castle, then look for opponent weaknesses.",
+    "attacking": "Open lines for fast development and kingside pressure.",
+    "pieceTargets": {
+      "Nf3": "attack e5, support d4",
+      "Bc4 or Bb5": "aim at f7 or pin a knight",
+      "O-O": "king safety",
+      "d4": "central break"
+    },
+    "opponentMistakes": [
+      "Slow development",
+      "Weak kingside",
+      "Premature queen moves"
+    ]
+  },
+  "children": [
+    {
+      "id": "1-e5",
+      "blackMove": "e5",
+      "blackMoveDescription": "Classical king-pawn — most common at all levels.",
+      "frequencyAtMyLevel": "40-45%",
+      "whiteMove": "Nf3",
+      "whiteMoveExplanation": "Attack e5 and prepare d4.",
+      "isDecisionPoint": true,
+      "decisionPointNote": "Black's 2nd move determines the opening: Nc6 → Scotch, Nf6 → Petroff, d6 → Philidor.",
+      "category": "main",
+      "children": [
+        {
+          "id": "1-e5-2-Nc6",
+          "blackMove": "Nc6",
+          "blackMoveDescription": "Defends e5, develops naturally — the main line.",
+          "frequencyAtMyLevel": "~70% of e5 games",
+          "whiteMove": "d4",
+          "whiteMoveExplanation": "Open the center immediately — this is the Scotch.",
+          "openingName": "Scotch Game",
+          "isDecisionPoint": false,
+          "category": "main",
+          "plan": {
+            "shortDescription": "Crack open the center early, trade in the middle, exploit space and lead in development.",
+            "attacking": "Central pawn break with d4; pressure on Black's lagging pieces after exchanges.",
+            "pieceTargets": {
+              "Nxd4": "central knight outpost",
+              "Be3 or Nc3": "support center, connect pieces",
+              "O-O or O-O-O": "depending on Black's setup",
+              "c-pawn": "support center or open lines"
+            },
+            "opponentMistakes": [
+              "Trying to keep the center closed with ...d6 — White just develops easily",
+              "Allowing doubled c-pawns without counterplay",
+              "Misplacing the queen early"
+            ]
+          },
+          "children": [
+            {
+              "id": "1-e5-2-Nc6-3-exd4",
+              "blackMove": "exd4",
+              "blackMoveDescription": "The main line — Black accepts the open center.",
+              "frequencyAtMyLevel": "~80% of Scotch games",
+              "whiteMove": "Nxd4",
+              "whiteMoveExplanation": "Recapture, centralize the knight.",
+              "isDecisionPoint": true,
+              "decisionPointNote": "Black's 4th move splits the Scotch into two main weapons: 4...Nf6 (Mieses) and 4...Bc5 (Classical).",
+              "category": "main",
+              "children": [
+                {
+                  "id": "scotch-Nf6",
+                  "blackMove": "Nf6",
+                  "blackMoveDescription": "Attacks e4 — Scotch, Mieses Variation.",
+                  "frequencyAtMyLevel": "~45% of Scotch mainlines",
+                  "whiteMove": "Nxc6",
+                  "whiteMoveExplanation": "Trade knights — gives Black doubled c-pawns.",
+                  "openingName": "Scotch, Mieses Variation",
+                  "isDecisionPoint": false,
+                  "category": "main",
+                  "plan": {
+                    "shortDescription": "Saddle Black with doubled c-pawns, then push e5 to kick the f6-knight and seize space.",
+                    "attacking": "e5 push gains space and chases the knight; Qe2 supports e5; queenside expansion later.",
+                    "pieceTargets": {
+                      "e5 pawn": "space and wedge",
+                      "Qe2": "supports e5, connects rooks",
+                      "b3 + Bb2": "long-diagonal pressure",
+                      "c4": "clamp on the d5-square"
+                    },
+                    "opponentMistakes": [
+                      "Allowing the e5 push without a plan against it",
+                      "Misplacing the bishop on a6 without follow-up",
+                      "Leaving the queen on e7 too long"
+                    ]
+                  },
+                  "children": [
+                    {
+                      "id": "scotch-Nf6-bxc6",
+                      "blackMove": "bxc6",
+                      "blackMoveDescription": "The main recapture, keeping the center.",
+                      "frequencyAtMyLevel": "~85%",
+                      "whiteMove": "e5",
+                      "whiteMoveExplanation": "Kick the knight, gain space.",
+                      "isDecisionPoint": false,
+                      "category": "main",
+                      "children": [
+                        {
+                          "id": "scotch-Nf6-Qe7",
+                          "blackMove": "Qe7",
+                          "blackMoveDescription": "Pins the e-pawn, prepares ...Nd5.",
+                          "frequencyAtMyLevel": "main line",
+                          "whiteMove": "Qe2",
+                          "whiteMoveExplanation": "Defend e5, prepare to trade queens or develop.",
+                          "isDecisionPoint": false,
+                          "category": "main",
+                          "children": [
+                            {
+                              "id": "scotch-Nf6-Nd5",
+                              "blackMove": "Nd5",
+                              "blackMoveDescription": "Centralizes the knight.",
+                              "frequencyAtMyLevel": "main line",
+                              "whiteMove": "c4",
+                              "whiteMoveExplanation": "Kick the knight, claim more space.",
+                              "isDecisionPoint": false,
+                              "category": "main",
+                              "children": [
+                                {
+                                  "id": "scotch-Nf6-Ba6",
+                                  "blackMove": "Ba6",
+                                  "blackMoveDescription": "Activates the bishop, pins the c4-pawn.",
+                                  "frequencyAtMyLevel": "main line",
+                                  "whiteMove": "b3",
+                                  "whiteMoveExplanation": "Defend c4, prepare Bb2 long-diagonal play.",
+                                  "isDecisionPoint": false,
+                                  "category": "main",
+                                  "plan": {
+                                    "shortDescription": "Complete development with Bb2 and Nd2, contest the long diagonal, eventually push g3/h4 or queenside.",
+                                    "attacking": "Long diagonal pressure, kingside expansion if Black castles short.",
+                                    "pieceTargets": {
+                                      "Bb2": "long diagonal",
+                                      "Nd2": "supports knight on d5 trade",
+                                      "g3 + Bg2": "if needed for kingside flexibility"
+                                    },
+                                    "opponentMistakes": [
+                                      "Trading the Ba6 too early",
+                                      "Castling into a weakened kingside",
+                                      "Misplaying ...g6 lines"
+                                    ]
+                                  },
+                                  "children": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "scotch-Bc5",
+                  "blackMove": "Bc5",
+                  "blackMoveDescription": "Develops with a hit on the d4-knight — Scotch Classical.",
+                  "frequencyAtMyLevel": "~45% of Scotch mainlines",
+                  "whiteMove": "Be3",
+                  "whiteMoveExplanation": "Defend the knight, prepare to trade if Black takes.",
+                  "openingName": "Scotch, Classical Variation",
+                  "isDecisionPoint": false,
+                  "category": "main",
+                  "plan": {
+                    "shortDescription": "Solidify with c3, develop harmoniously, and prepare a slow squeeze; f4 push if Black overextends.",
+                    "attacking": "Centralized pieces, latent f4 break, queenside expansion via b4.",
+                    "pieceTargets": {
+                      "c3": "support center, give a luft for the d4-knight",
+                      "Bc4": "aim at f7 and central squares",
+                      "O-O": "king safety, prepare f4",
+                      "Be2/Bd3": "regroup if Black plays ...Ne5"
+                    },
+                    "opponentMistakes": [
+                      "Trading the dark-square bishop without compensation",
+                      "Overextending the queen on f6",
+                      "Allowing f4 with the knight loose on e5"
+                    ]
+                  },
+                  "children": [
+                    {
+                      "id": "scotch-Bc5-Qf6",
+                      "blackMove": "Qf6",
+                      "blackMoveDescription": "Hits the knight and f2, the main line.",
+                      "frequencyAtMyLevel": "~70%",
+                      "whiteMove": "c3",
+                      "whiteMoveExplanation": "Solid; supports d4-knight, prepares natural development.",
+                      "isDecisionPoint": false,
+                      "category": "main",
+                      "children": [
+                        {
+                          "id": "scotch-Bc5-Nge7",
+                          "blackMove": "Nge7",
+                          "blackMoveDescription": "Develops the knight without blocking the queen.",
+                          "frequencyAtMyLevel": "main line",
+                          "whiteMove": "Bc4",
+                          "whiteMoveExplanation": "Active bishop, eyes f7.",
+                          "isDecisionPoint": false,
+                          "category": "main",
+                          "children": [
+                            {
+                              "id": "scotch-Bc5-Ne5",
+                              "blackMove": "Ne5",
+                              "blackMoveDescription": "Tries to challenge the active bishop.",
+                              "frequencyAtMyLevel": "main line",
+                              "whiteMove": "Be2",
+                              "whiteMoveExplanation": "Retreat, keep the bishop, prepare O-O and f4.",
+                              "isDecisionPoint": false,
+                              "category": "main",
+                              "plan": {
+                                "shortDescription": "Castle, prepare f4 to drive the e5-knight and open lines.",
+                                "attacking": "f4 push, central majority, kingside space.",
+                                "pieceTargets": {
+                                  "O-O": "king safety first",
+                                  "f4": "kick the e5-knight",
+                                  "Nd2/Nf3": "rerouting to active squares"
+                                },
+                                "opponentMistakes": [
+                                  "Leaving the knight on e5 when f4 comes",
+                                  "Trading queens into a worse endgame",
+                                  "Allowing d4-d5 break in some structures"
+                                ]
+                              },
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1-e5-2-Nf6",
+          "blackMove": "Nf6",
+          "blackMoveDescription": "Counterattacks e4 instead of defending e5.",
+          "frequencyAtMyLevel": "~15% of e5 games",
+          "whiteMove": "Nxe5",
+          "whiteMoveExplanation": "Take the pawn — Petroff defense.",
+          "openingName": "Petroff Defense",
+          "isDecisionPoint": false,
+          "category": "main",
+          "plan": {
+            "shortDescription": "Simplify, develop, no drama. Petroff lines tend to be symmetrical and drawish; just play solid moves.",
+            "attacking": "Quiet development, slight space edge with d4.",
+            "pieceTargets": {
+              "Nf3": "regroup after exchanges",
+              "d4": "central space",
+              "Nc3 or Bd3": "natural development"
+            },
+            "opponentMistakes": [
+              "Taking on e4 too early before defending the knight",
+              "Misplacing the queen on e7 prematurely"
+            ]
+          },
+          "children": [
+            {
+              "id": "petroff-d6",
+              "blackMove": "d6",
+              "blackMoveDescription": "Kicks the knight before recapturing.",
+              "frequencyAtMyLevel": "main line — never take on e4 first!",
+              "whiteMove": "Nf3",
+              "whiteMoveExplanation": "Retreat — if you take e4 first, ...Qe7 wins material.",
+              "isDecisionPoint": false,
+              "category": "main",
+              "children": [
+                {
+                  "id": "petroff-Nxe4",
+                  "blackMove": "Nxe4",
+                  "blackMoveDescription": "Recaptures the e-pawn.",
+                  "frequencyAtMyLevel": "main line",
+                  "whiteMove": "Nc3",
+                  "whiteMoveExplanation": "Challenge the knight, simple development.",
+                  "isDecisionPoint": false,
+                  "category": "main",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1-e5-2-d6",
+          "blackMove": "d6",
+          "blackMoveDescription": "Passive defense of e5 — Philidor Defense.",
+          "frequencyAtMyLevel": "~5%",
+          "whiteMove": "d4",
+          "whiteMoveExplanation": "Take the center — Black is passive, claim space.",
+          "openingName": "Philidor Defense",
+          "isDecisionPoint": false,
+          "category": "main",
+          "plan": {
+            "shortDescription": "Take the center, develop with Nc3, Bc4, O-O. Black is cramped; press the space advantage.",
+            "attacking": "Central space, attack on the cramped kingside.",
+            "pieceTargets": {
+              "Nc3": "support center",
+              "Bc4": "active diagonal",
+              "O-O": "king safety",
+              "dxe5": "if Black is slow, simplify with a small edge"
+            },
+            "opponentMistakes": [
+              "Allowing dxe5 with a passive setup",
+              "Slow development",
+              "Castling into open lines"
+            ]
+          },
+          "children": []
+        },
+        {
+          "id": "1-e5-2-other",
+          "blackMove": "Bc5",
+          "blackMoveDescription": "Representative of all 2nd-move sidelines (Bc5, f6?, Qf6, etc.). Same plan: develop and punish slow play.",
+          "frequencyAtMyLevel": "~10% combined",
+          "whiteMove": "Nxe5",
+          "whiteMoveExplanation": "Just take the pawn — 2...Bc5 doesn't defend e5. For other sidelines, develop with d4/Nc3.",
+          "isDecisionPoint": false,
+          "category": "rare",
+          "plan": {
+            "shortDescription": "Classical development: d4, Nc3, Bc4, O-O. Don't try to refute weird moves — develop and let them collapse.",
+            "attacking": "Central majority, fast development.",
+            "pieceTargets": {
+              "d4": "center",
+              "Nc3": "develop",
+              "Bc4": "active bishop",
+              "O-O": "king safety"
+            },
+            "opponentMistakes": [
+              "Premature attacks with undeveloped pieces",
+              "Weakening kingside with ...f6",
+              "Bringing the queen out too early"
+            ]
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "1-c5",
+      "blackMove": "c5",
+      "blackMoveDescription": "Sicilian — Black fights for the center asymmetrically.",
+      "frequencyAtMyLevel": "~20-25%",
+      "whiteMove": "c3",
+      "whiteMoveExplanation": "Alapin — prepare d4 with pawn support instead of an open Sicilian.",
+      "openingName": "Sicilian, Alapin Variation",
+      "isDecisionPoint": false,
+      "category": "survival",
+      "plan": {
+        "shortDescription": "Build the d4+e4 center, develop normally, avoid memorizing open Sicilian theory.",
+        "attacking": "Central pawn duo, healthy development, slight space advantage.",
+        "pieceTargets": {
+          "d4": "claim the center",
+          "Nf3": "support d4",
+          "Bd3": "natural development",
+          "O-O": "king safety"
+        },
+        "opponentMistakes": [
+          "...d5 too early can lead to an isolated queen pawn",
+          "Pushing ...Nf6 then panicking when e5 comes",
+          "Trading pieces into worse endgames"
+        ]
+      },
+      "children": [
+        {
+          "id": "alapin-d5",
+          "blackMove": "d5",
+          "blackMoveDescription": "Main response — challenges the center directly.",
+          "frequencyAtMyLevel": "~50%",
+          "whiteMove": "exd5",
+          "whiteMoveExplanation": "Trade, then bring the queen out with tempo only if ...Qxd5 is played.",
+          "isDecisionPoint": false,
+          "category": "survival",
+          "children": []
+        },
+        {
+          "id": "alapin-Nf6",
+          "blackMove": "Nf6",
+          "blackMoveDescription": "Attacks e4 — the other main response.",
+          "frequencyAtMyLevel": "~35%",
+          "whiteMove": "e5",
+          "whiteMoveExplanation": "Push and gain space; the knight has to move.",
+          "isDecisionPoint": false,
+          "category": "survival",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "1-c6",
+      "blackMove": "c6",
+      "blackMoveDescription": "Caro-Kann — solid defense, prepares ...d5.",
+      "frequencyAtMyLevel": "~8%",
+      "whiteMove": "d4",
+      "whiteMoveExplanation": "Build the center, head into the Advance.",
+      "isDecisionPoint": false,
+      "category": "survival",
+      "children": [
+        {
+          "id": "caro-d5",
+          "blackMove": "d5",
+          "blackMoveDescription": "Main move — challenges the center.",
+          "frequencyAtMyLevel": "~95%",
+          "whiteMove": "e5",
+          "whiteMoveExplanation": "Advance Variation — lock the center, head for a space-based middlegame.",
+          "openingName": "Caro-Kann, Advance Variation",
+          "isDecisionPoint": false,
+          "category": "survival",
+          "plan": {
+            "shortDescription": "Hold the e5 wedge, develop Nf3/Be2/O-O, then expand on the kingside.",
+            "attacking": "Kingside space, eventual f4 push.",
+            "pieceTargets": {
+              "Nf3": "supports e5 and d4",
+              "Be2": "calm development",
+              "O-O": "king safety",
+              "c3": "support d4 if needed"
+            },
+            "opponentMistakes": [
+              "Trading the light-squared bishop too late",
+              "Allowing g4 to kick the bishop on f5",
+              "Passive piece play behind the pawn chain"
+            ]
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "1-e6",
+      "blackMove": "e6",
+      "blackMoveDescription": "French Defense — solid, slightly passive structure.",
+      "frequencyAtMyLevel": "~8%",
+      "whiteMove": "d4",
+      "whiteMoveExplanation": "Build the center.",
+      "isDecisionPoint": false,
+      "category": "survival",
+      "children": [
+        {
+          "id": "french-d5",
+          "blackMove": "d5",
+          "blackMoveDescription": "Main move.",
+          "frequencyAtMyLevel": "~95%",
+          "whiteMove": "exd5",
+          "whiteMoveExplanation": "Exchange French — symmetrical, but White moves first.",
+          "openingName": "French Defense, Exchange Variation",
+          "isDecisionPoint": false,
+          "category": "survival",
+          "plan": {
+            "shortDescription": "Symmetrical pawn structure; fight for the e-file, develop with Nf3, Bd3, O-O.",
+            "attacking": "Fight for the e-file with rooks; slight initiative because White moves first.",
+            "pieceTargets": {
+              "Nf3": "develop",
+              "Bd3": "active bishop on the b1-h7 diagonal",
+              "O-O": "king safety",
+              "Re1": "fight for e-file"
+            },
+            "opponentMistakes": [
+              "Allowing Bxh7+ patterns after castling",
+              "Slow rook development on the e-file",
+              "Trading queens into a worse endgame structure"
+            ]
+          },
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "1-d5",
+      "blackMove": "d5",
+      "blackMoveDescription": "Scandinavian — direct counter-strike at e4.",
+      "frequencyAtMyLevel": "~5%",
+      "whiteMove": "exd5",
+      "whiteMoveExplanation": "Take the pawn — Black usually recaptures with the queen.",
+      "openingName": "Scandinavian Defense",
+      "isDecisionPoint": false,
+      "category": "survival",
+      "plan": {
+        "shortDescription": "Develop with tempo: every move attacks Black's exposed queen and gains time.",
+        "attacking": "Tempo gains on the queen, central development, fast O-O.",
+        "pieceTargets": {
+          "Nc3": "attacks the queen on d5/a5",
+          "d4": "claim the center",
+          "Nf3": "natural development",
+          "Bc4 or Bd3": "active bishop"
+        },
+        "opponentMistakes": [
+          "Leaving the queen exposed",
+          "Slow ...Nf6 development",
+          "Misplacing the queen on a5 with no follow-up"
+        ]
+      },
+      "children": []
+    },
+    {
+      "id": "1-Nf6",
+      "blackMove": "Nf6",
+      "blackMoveDescription": "Alekhine's Defense — provokes White's center.",
+      "frequencyAtMyLevel": "~3%",
+      "whiteMove": "e5",
+      "whiteMoveExplanation": "Kick the knight, take the space.",
+      "openingName": "Alekhine's Defense",
+      "isDecisionPoint": false,
+      "category": "survival",
+      "plan": {
+        "shortDescription": "Take space, don't chase the knight, develop sensibly. The space alone is the advantage.",
+        "attacking": "Big center, slow kingside expansion.",
+        "pieceTargets": {
+          "d4": "central majority",
+          "Nf3": "supports e5",
+          "c4 (optional)": "Four Pawns lines — risky",
+          "Be2 or Bd3": "natural development"
+        },
+        "opponentMistakes": [
+          "Trying to over-attack the knight and leaving weaknesses",
+          "Allowing c4 with no piece play",
+          "Bad knight placement on Nb6 or Nd5"
+        ]
+      },
+      "children": [
+        {
+          "id": "alekhine-Nd5",
+          "blackMove": "Nd5",
+          "blackMoveDescription": "Main retreat.",
+          "frequencyAtMyLevel": "~90%",
+          "whiteMove": "d4",
+          "whiteMoveExplanation": "Claim more space.",
+          "isDecisionPoint": false,
+          "category": "survival",
+          "children": [
+            {
+              "id": "alekhine-d6",
+              "blackMove": "d6",
+              "blackMoveDescription": "Strike at the e5-pawn.",
+              "frequencyAtMyLevel": "main line",
+              "whiteMove": "Nf3",
+              "whiteMoveExplanation": "Support e5, develop.",
+              "isDecisionPoint": false,
+              "category": "survival",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1-misc",
+      "blackMove": "d6",
+      "blackMoveDescription": "Representative of all anti-systems (Pirc 1...d6, Modern 1...g6, Owen 1...b6, etc.). All met the same way.",
+      "frequencyAtMyLevel": "~5-10% combined",
+      "whiteMove": "d4",
+      "whiteMoveExplanation": "Default plan: classical setup. Take the center, then develop methodically.",
+      "isDecisionPoint": true,
+      "decisionPointNote": "All Black setups in this branch (Pirc/Modern/Owen) are met the same way: 2.d4, 3.Nf3, 4.Nc3, O-O. Don't memorize, develop.",
+      "category": "survival",
+      "plan": {
+        "shortDescription": "Classical setup: 2.d4, 3.Nf3, 4.Nc3, develop bishops, castle, look for opponent weaknesses.",
+        "attacking": "Big center, healthy development, eventual e5 or kingside push.",
+        "pieceTargets": {
+          "d4 + e4": "central duo",
+          "Nf3": "support d4 and e5",
+          "Nc3": "support e4 and prepare e5",
+          "Be2 or Bc4": "natural development",
+          "O-O": "king safety, then play in the center"
+        },
+        "opponentMistakes": [
+          "Letting White complete classical development without challenging the center",
+          "Misplacing the bishop on g7 with no counterplay",
+          "Premature attacks with undeveloped pieces"
+        ]
+      },
+      "children": []
+    }
+  ]
+}
