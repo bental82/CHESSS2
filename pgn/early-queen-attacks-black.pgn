@@ -1,0 +1,141 @@
+[Event "Early Queen Attacks - Black Defense"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Wayward Queen Attack (Parham)"]
+[Black "Black to play"]
+[Result "*"]
+[Annotator "Repertoire"]
+
+{Chapter 1: Wayward Queen Attack - 1.e4 e5 2.Qh5
+KEY IDEA: defend e5, don't panic about f7, then KICK the queen with tempo (g6, Nf6).
+RULE: never block f7 with Qe7 unless forced - develop pieces with tempo on the queen.}
+1. e4 e5 2. Qh5 {Threatens Qxe5+ winning the pawn, and dreams of Qxf7#.}
+Nc6 {Defends e5. Best move. NOT 2...Nf6?? 3.Qxe5+ winning a pawn.}
+3. Bc4 {Now threatens 4.Qxf7# (Scholar's Mate variant).}
+( 3. Nf3 Nf6 {Attacks the queen.} 4. Qh4 Bc5 5. Bc4 d6 {Black is fine, just develop normally.} )
+( 3. Qf3 Nf6 4. Bc4 Nd4 {Hits the queen. Black is already better.} 5. Qd3 d5! 6. exd5 Bf5 $17 )
+3... g6! {The key move. Kicks the queen AND prepares Bg7. f7 is now defended by the king.}
+4. Qf3 {Still eyeing f7.}
+( 4. Qxe5+ Nxe5! {BEST - the c6 knight defends e5, free queen.}
+  ( 4... Qe7 {PRACTICAL FALLBACK if you don't spot Nxe5. Trades queens, loses a pawn, but the development advantage holds the position.} 5. Qxe7+ Ngxe7 {Black is down a pawn but white has zero development - this is playable.} ) )
+( 4. Qe2 Nf6 5. Nf3 Bg7 {Black is just better.} )
+( 4. Qh4 Nf6 {Threatens g5 trapping the queen.} 5. Nf3 Bg7 $15 )
+4... Nf6! {Defends f7 again, develops. NOT 4...Qf6?? 5.Qb3 attacking f7 and b7.}
+5. Ne2 {Trying to support a g4 push.}
+( 5. g4? Nd4! 6. Qd3 d5! {Black smashes the center, white's king is in deep trouble.} )
+( 5. Nc3 Bg7 6. d3 d6 {Black is comfortably better. White's queen is misplaced.} )
+( 5. Qb3 Nd4! {Hits c2 AND the queen.} 6. Bxf7+ Ke7 7. Qc4 b5! 8. Qxd4 exd4 9. Bb3 {Black is up queen for knight + pawn. King on e7 is awkward but the extra material is decisive.} )
+5... Bg7 6. Nbc3 d6 {Black has a healthy development advantage. Castle short and play normal chess.} *
+
+[Event "Early Queen Attacks - Black Defense"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Scholar's Mate Attempt (Bc4 + Qh5)"]
+[Black "Black to play"]
+[Result "*"]
+
+{Chapter 2: Classic Scholar's Mate - 1.e4 e5 2.Bc4 followed by 3.Qh5
+KEY IDEA: when you see Bc4 + Qh5, the threat is Qxf7#. Defend f7 with the KNIGHT to f6
+only AFTER the bishop is no longer pinning your defense. The clean answer is g6 + Nf6.}
+1. e4 e5 2. Bc4 Nc6 {Develop normally.}
+3. Qh5 {Threatens Qxf7#.}
+( 3. Qf3 Nf6! {Blocks the f-file, defending f7 from Qxf7+. Also attacks e4.} 4. d3 Bc5 5. Nc3 d6 $11 )
+( 3. Nf3 {Normal play, transposes to Italian.} )
+3... g6! {Same idea - kick the queen, defend f7 with the king.}
+( 3... Qe7 {Ugly but holds, blocks own bishop.} 4. Nc3 Nf6 {Attacks the queen.} 5. Qf3 d6 $11 )
+( 3... Nf6?? 4. Qxf7# {The classic Scholar's Mate.} )
+4. Qf3 {Still hunting f7.}
+( 4. Qxe5+ Nxe5! {BEST - the c6 knight defends e5, free queen.}
+  ( 4... Qe7 {PRACTICAL FALLBACK - trade queens, down a pawn, but excellent development.} 5. Qxe7+ Ngxe7 {Playable for black.} ) )
+( 4. Qd1 {Retreat, white wasted moves.} Nf6 5. Nc3 Bg7 $15 )
+4... Nf6 {Now safe to develop the knight - f7 is defended by the king (g6 blocked the diagonal).}
+5. Ne2 {White tries to support g4.}
+( 5. Qb3 {Double attack: f7 and b7.} Nd4! {Hits the queen and threatens Nxc2+.} 6. Bxf7+ Ke7 7. Qc4 b5 8. Qxd4 exd4 9. Bb3 {Black is up material and has a strong attack.} )
+( 5. g4? Nd4! 6. Qd3 d5! {Black smashes the center.} 7. exd5 Bf5! $19 )
+5... Bg7 6. Nbc3 d6 {Black is just better. White's queen is misplaced, development is poor.} *
+
+[Event "Early Queen Attacks - Black Defense"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Napoleon Opening (Qf3)"]
+[Black "Black to play"]
+[Result "*"]
+
+{Chapter 3: Napoleon's Opening - 1.e4 e5 2.Qf3
+KEY IDEA: queen on f3 blocks the knight's natural square. Develop with tempo,
+NEVER allow Qxf7#. The knight goes to f6 only when safe; otherwise Nc6 first.}
+1. e4 e5 2. Qf3 {Attacks f7. Not yet mate (king can take the queen) - but combined with Bc4 it WILL become Scholar's Mate.}
+Nc6 {Defends e5, develops. Best and most flexible.}
+( 2... Nf6 {Also playable - if 3.Qxf7+? Kxf7 black wins the queen. But careful: after 3.Bc4 you must not allow Qxf7#.} )
+3. Bc4 {NOW threatens Qxf7# - because the bishop guards the queen.}
+( 3. Nc3 Nf6 4. Bc4 Bc5 {Equal, normal italian-like position.} )
+3... Nf6! {Now safe - knight defends key squares and attacks e4.}
+( 3... g6 {Also playable, prepares Bg7.} )
+4. d3 {Defends e4.}
+( 4. Qb3 Nd4! {Hits queen and threatens Nxc2+.} 5. Bxf7+ Ke7 6. Qd5 Nxd5 7. exd5 Nxc2+ $19 )
+( 4. Ne2 Bc5 5. Nbc3 O-O $15 )
+4... Bc5 5. Nc3 d6 6. Bg5 {Pinning the knight.}
+h6 7. Bxf6 Qxf6 {Black has equalized comfortably with the bishop pair.} *
+
+[Event "Early Queen Attacks - Black Defense"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Qh5 vs Sicilian"]
+[Black "Black to play"]
+[Result "*"]
+
+{Chapter 4: Early Qh5 vs the Sicilian - 1.e4 c5 2.Qh5
+KEY IDEA: against the Sicilian, Qh5 has even less bite. There's no e5 pawn to attack,
+so the only threat is Qxc5 (winning a pawn). Defend with Nc6 or e6, develop, win.}
+1. e4 c5 2. Qh5 {Attacks c5. Pointless but annoying.}
+Nc6! {Defends c5 with development. Best.}
+( 2... e6 3. Qf3 Nc6 4. Bc4 a6 {Black is fine.} )
+( 2... d6 {Also fine - if 3.Qxc5?? dxc5 wins the queen.} 3. Nf3 Nc6 $11 )
+( 2... g6?! {Weakens dark squares. Queen is attacked, white retreats.} 3. Qf3 Bg7 4. Nc3 Nc6 {Black is OK but has slightly weakened the king position.} )
+3. Bc4 {Threatens Qxf7#.}
+( 3. Nf3 Nf6 {Attacks the queen.} 4. Qh4 e6 5. Nc3 d5 $15 )
+3... e6! {Blocks the diagonal, defends f7, prepares ...d5 hitting queen and bishop.}
+4. Qf3 {Persisting.}
+( 4. Qe2 Nf6 5. Nc3 Be7 6. d3 O-O {Solid equal position - white's queen is misplaced on e2.} )
+4... a6 {Prepares ...b5 kicking the bishop, then ...Nge7 and black is just better.}
+5. Nc3 b5 6. Bb3 Nge7 7. Nge2 Bb7 {Black has excellent development, white has wasted tempi. Standard advantage in such positions.} *
+
+[Event "Early Queen Attacks - Black Defense"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "General Principles"]
+[Black "Memorize these"]
+[Result "*"]
+
+{Chapter 5: GOLDEN RULES against early queen sorties
+
+1. DON'T PANIC. An early queen is bad strategy for the attacker - it violates
+   opening principles. The queen will get kicked around.
+
+2. NEVER play Nf6 if it allows Qxf7# or Qxf7+ - check Bc4 + Qh5/Qf3 setups first.
+
+3. The defense against Qh5 + Bc4 is ALMOST ALWAYS: ...g6 then ...Nf6 then ...Bg7.
+   The g6 pawn defends f7 (with the king behind it) and blunts the bishop on c4.
+
+4. The defense against Qf3 alone is: develop with ...Nc6 and ...Nf6, watch f7.
+
+5. If the queen comes to b3 (double attack f7 + b7), the killer move is often
+   ...Nd4! attacking the queen AND threatening Nxc2+.
+
+6. AFTER you survive the opening, you are usually BETTER - white wasted moves
+   on the queen. Castle, complete development, then convert the advantage.
+
+7. The square c2 is white's weakness when queen is out early. Look for Nd4-Nxc2+.
+
+DRILL ORDER:
+- Wayward Queen (chapter 1) - most common at club level
+- Scholar's Mate (chapter 2) - second most common
+- Napoleon (chapter 3) - rare but tricky
+- Qh5 vs Sicilian (chapter 4) - if you play c5}
+
+1. e4 e5 {Practice from here against any early queen move.} *

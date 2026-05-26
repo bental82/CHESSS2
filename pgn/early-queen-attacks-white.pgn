@@ -1,0 +1,139 @@
+[Event "Early Queen Attacks - White Response"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "White to play"]
+[Black "Scandinavian Defense"]
+[Result "*"]
+[Annotator "Repertoire"]
+
+{Chapter 1: Scandinavian - 1.e4 d5 2.exd5 Qxd5
+KEY IDEA: when Black recaptures with the queen on d5, you GAIN A TEMPO by playing
+3.Nc3 attacking it. Black must move the queen again, you keep developing.
+RULE: develop normally (Nc3, d4, Nf3, Bc4 or Bd3), don't be afraid of the early queen.}
+1. e4 d5 2. exd5 Qxd5 3. Nc3! {Attacks the queen with tempo. The whole point of meeting the Scandinavian.}
+Qa5 {Most common. Pins nothing yet but eyes the long diagonal.}
+( 3... Qd6 {Modern Scandinavian, very common.} 4. d4 Nf6 5. Nf3 a6 6. Bc4 {Standard setup. White develops fast, has more central space.} b5 7. Bb3 Bb7 8. O-O e6 9. Re1 $14 )
+( 3... Qd8 {Passive but solid.} 4. d4 Nf6 5. Nf3 g6 ( 5... c6 6. Bc4 Bf5 7. Bd2 e6 8. Qe2 $14 ) 6. Bc4 Bg7 7. O-O O-O 8. Re1 $14 )
+( 3... Qe5+ {Bad - loses more time.} 4. Be2! {Simple block.} ( 4. Nge2 {Also fine.} ) 4... Bf5 ( 4... c6 5. Nf3 Qc7 6. d4 $16 ) 5. Nf3 Qc5 6. d4 Qb6 7. Na4 $16 )
+( 3... Qe6+? {Awful.} 4. Be2 {Threat is Nd5 next.} c6 5. Nf3 $16 )
+( 3... Qd7 {Rare and passive.} 4. d4 Nf6 5. Nf3 c6 6. Bc4 $14 )
+4. d4 {Build the center.}
+Nf6 5. Nf3 c6 {Black needs a square for the queen.}
+6. Bc4 {Develop, eye f7.}
+( 6. Bd2 {Threatens Nd5 next.} Bf5 7. Bc4 e6 8. Qe2 Bb4 9. O-O-O $14 )
+6... Bf5 {Most common.}
+7. Bd2! {Prepares Nd5 ideas and Qa5 is kicked next move.}
+( 7. O-O e6 8. Bd2 $14 )
+7... e6 8. Nd5! {Forces the queen to commit.}
+( 8. Qe2 Bb4 9. O-O-O $14 )
+8... Qd8
+( 8... Qxd2+? 9. Qxd2 Nxd5 10. Bxd5 cxd5 11. O-O $16 )
+( 8... Nxd5 9. Bxd5 Bb4 10. Bxb4 Qxb4+ 11. c3 Qe7 12. O-O $14 )
+9. Nxf6+ Qxf6 10. Qe2 {White is comfortably better. More space, easier development, queen is misplaced on f6.} *
+
+[Event "Early Queen Attacks - White Response"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "White to play"]
+[Black "Center Counter Sidelines"]
+[Result "*"]
+
+{Chapter 2: Scandinavian sidelines - 1.e4 d5 with weird queen moves
+KEY IDEA: any time the black queen comes out early, your Nc3 / Bd2 / Nd5 ideas
+gain tempo. Don't let yourself be intimidated.}
+1. e4 d5 2. exd5 Nf6 {Marshall Variation - delaying queen recapture.}
+( 2... Qxd5 3. Nc3 {See chapter 1.} )
+3. d4! {Best - hold the pawn for now.}
+( 3. c4 c6! {Icelandic Gambit - tricky, avoid.} )
+3... Nxd5
+( 3... Qxd5 4. Nc3 Qa5 {Transposes to chapter 1.} )
+4. Nf3 {Calm development.}
+g6 5. Bc4 Nb6 6. Bb3 Bg7 7. O-O O-O 8. Re1 $14 {White has the classic central advantage.} *
+
+[Event "Early Queen Attacks - White Response"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "White to play"]
+[Black "Black plays Qf6 / Qh4 tricks"]
+[Result "*"]
+
+{Chapter 3: Black brings the queen out early in 1...e5 lines
+KEY IDEA: if Black plays an early Qf6 or Qh4, you develop NORMALLY and the queen
+gets in the way of Black's own pieces (especially blocks the f6 knight square).
+Don't try to "punish" it tactically - just develop and the position plays itself.}
+1. e4 e5 2. Nf3 Qf6?! {The Greco trap idea - hoping for ...Qxf2#. Rare but it happens.}
+( 2... Qh4?? 3. Nxh4 {Free queen.} )
+3. Nc3! {Develop. Knight covers d5 and Black's queen blocks the f6 knight.}
+( 3. Bc4 {Also good but allows ...Qg6 with some ideas.} )
+3... Bc5 {Trying to attack f2.}
+( 3... c6 4. d4 exd4 5. Nd5! Qd8 6. Nxd4 $16 )
+4. Bc4! {Defends f2 (with king behind it) and develops.}
+Ne7 {The only square for the knight - f6 is blocked.}
+( 4... Nc6 5. d3 d6 6. Bg5! Qg6 7. Nh4 Qh5 8. f3 $16 {Queen is in deep trouble.} )
+5. d3 d6 6. Na4! {Trades off Black's good bishop, and the misplaced queen gives White a clear edge.} Bb6 7. Nxb6 axb6 8. O-O $14 *
+
+[Event "Early Queen Attacks - White Response"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "White to play"]
+[Black "Englund Gambit (1...e5 vs 1.d4 - but we play 1.e4)"]
+[Result "*"]
+
+{Chapter 4: Black plays an early ...Qe7 / ...Qd6 setup in the Caro-Kann or French
+KEY IDEA: in the Advance Caro-Kann (3.e5) Black sometimes plays an early ...Qb6 or ...Qa5.
+Don't panic - develop pieces, the queen will be a target later.}
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3 e6 5. Be2 Qb6?! {Premature queen sortie.}
+( 5... Nd7 6. O-O {Standard.} )
+6. O-O! {Develop, ignore the b2 threat.}
+( 6. b3? {Weakens dark squares for no reason.} )
+6... Qxb2??
+( 6... Nd7 7. c3 {Standard play, queen is awkward on b6 but black survives.} )
+7. Nbd2! {Threatens Rb1 trapping the queen, and Nc4-Nxe5 or similar.} Qb6 8. Rb1 Qd8 9. c4! $18 {White is winning - massive development lead.} *
+
+[Event "Early Queen Attacks - White Response"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "Principles"]
+[Black "Memorize these"]
+[Result "*"]
+
+{Chapter 5: GOLDEN RULES against Black's early queen sorties
+
+1. AGAINST THE SCANDINAVIAN (1...d5 2.exd5 Qxd5):
+   - Always play 3.Nc3 with tempo.
+   - Build the center with 4.d4.
+   - Develop Nf3, Bc4, Bd2.
+   - Look for the Nd5! breakthrough when the queen is on a5.
+
+2. AGAINST ANY EARLY ...Qf6 / ...Qh4 IN 1.e4 e5 LINES:
+   - Just develop. Nc3, Bc4, d3.
+   - Black's queen BLOCKS the f6 square for the knight - that's a positional advantage for you.
+   - Don't try to win the queen with tactics unless they're 100% clean.
+
+3. AGAINST ...Qb6 ATTACKING B2:
+   - In closed positions, b2 is often poisoned - taking costs Black multiple tempi.
+   - Develop with Nbd2 or Nc3 and look for Rb1 to harass.
+
+4. GENERAL PRINCIPLES:
+   - The early queen is YOUR friend - every move you develop, Black has to move the queen again.
+   - Develop with tempo: Nc3 hits Qd5 / Qa5, Bd2 prepares Nd5 to hit the queen again.
+   - Don't be afraid - early queens are bad strategy and they violate opening principles.
+
+5. THE FOUR KEY SQUARES FOR HARASSING BLACK'S QUEEN:
+   - Nc3 / Nd5 (hits a5, b4, f6, e7)
+   - Bd2 (supports Nd5)
+   - d4 (gains space, blocks queen's central retreat)
+   - Bb5+ (deflects via check in some lines)
+
+DRILL ORDER:
+- Scandinavian main lines (chapter 1) - by FAR the most common
+- Scandinavian sidelines (chapter 2)
+- Queen-tricks in e5 openings (chapter 3) - rare but easy to mishandle
+- Caro/French ...Qb6 (chapter 4) - positional, not tactical}
+
+1. e4 {Practice from here against any early queen move.} *
