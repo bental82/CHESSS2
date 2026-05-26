@@ -90,8 +90,9 @@ Don't panic - develop pieces, the queen will be a target later.}
 ( 5... Nd7 6. O-O {Standard.} )
 6. O-O! {Develop, ignore the b2 threat.}
 ( 6. b3? {Weakens dark squares for no reason.} )
-6... Qxb2?? 7. Nbd2! {Threatens Rb1 trapping the queen, and Nc4-Nxe5 or similar.} Qb6 8. Rb1 Qd8 9. c4! $18 {White is winning - massive development lead.}
-( 6... Nd7 7. c3 {Standard play, queen is awkward on b6.} ) *
+6... Qxb2??
+( 6... Nd7 7. c3 {Standard play, queen is awkward on b6 but black survives.} )
+7. Nbd2! {Threatens Rb1 trapping the queen, and Nc4-Nxe5 or similar.} Qb6 8. Rb1 Qd8 9. c4! $18 {White is winning - massive development lead.} *
 
 [Event "Early Queen Attacks - White Response"]
 [Site "?"]
